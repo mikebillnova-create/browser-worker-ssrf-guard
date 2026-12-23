@@ -1,0 +1,10 @@
+{
+  "name": "browser-worker-ssrf-guard",
+  "version": "1.0.0",
+  "description": "Small egress proxy that stops a Playwright or Lighthouse worker from reaching your internal network",
+  "license": "MIT",
+  "main": "guard.js",
+  "scripts": { "test": "node test.js" },
+  "engines": { "node": ">=20" },
+  "devDependencies": { "playwright-core": "^1.50.0" }
+}
